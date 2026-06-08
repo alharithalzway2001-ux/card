@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>البطاقة الرقمية الشخصية</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- استدعاء أيقونات الخطوط الاحترافية -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- الدوائر الخلفية المضيئة المتحركة -->
+    <div class="background-glow">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+    </div>
+
+    <!-- حاوية البطاقة التفاعلية -->
+    <div class="card-container" id="tilt-card">
+        <div class="card-glow"></div>
+        <div class="card-content">
+            
+            <!-- الصورة الشخصية -->
+            <div class="avatar-container">
+                <div class="avatar-ripple"></div>
+                <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=256&auto=format&fit=crop" alt="الصورة الشخصية" class="avatar">
+            </div>
+
+            <!-- الاسم والتخصص -->
+            <h1 class="name">سارو</h1>
+            <p class="tagline">مصمم هويات بصرية ومطور واجهات</p>
+
+            <div class="divider"></div>
+
+            <!-- أزرار التواصل الاجتماعي والروابط -->
+            <div class="links-wrapper">
+                <a href="https://behance.net" target="_blank" class="link-item">
+                    <span class="icon"><i class="fab fa-behance"></i></span>
+                    <span class="text">معرض أعمالي على Behance</span>
+                    <span class="arrow"><i class="fas fa-chevron-left"></i></span>
+                </a>
+
+                <a href="https://instagram.com" target="_blank" class="link-item">
+                    <span class="icon"><i class="fab fa-instagram"></i></span>
+                    <span class="text">تابعني على Instagram</span>
+                    <span class="arrow"><i class="fas fa-chevron-left"></i></span>
+                </a>
+
+                <a href="https://wa.me/" target="_blank" class="link-item">
+                    <span class="icon"><i class="fab fa-whatsapp"></i></span>
+                    <span class="text">تواصل معي عبر WhatsApp</span>
+                    <span class="arrow"><i class="fas fa-chevron-left"></i></span>
+                </a>
+            </div>
+
+            <!-- حقوق الحقوق في الأسفل -->
+            <div class="footer-credit">
+                <p>© 2026 جميع الحقوق محفوظة</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ربط جافاسكريبت للتأثيرات الحركية -->
+    <script src="script.js"></script>
+</body>
+</html>
